@@ -1,0 +1,189 @@
+@font-face { font-family: Formula1; src: url('fonts/Formula1-Wide_web_0.ttf'); }
+
+@keyframes girar{
+    from {transform: rotate(0deg);}
+    to {transform: rotate(360deg);}
+}
+
+/*@keyframes Fiesta {*/
+/*    0%   {background-color:red; left:0px; top:0px;}*/
+/*    25%  {background-color:yellow; left:200px; top:0px;}*/
+/*    50%  {background-color:blue; left:200px; top:200px;}*/
+/*    75%  {background-color:green; left:0px; top:200px;}*/
+/*    100% {background-color:red; left:0px; top:0px;}*/
+/*}*/
+
+h1 {
+    color: #ffffff;
+    /*background-color: #666769;*/
+    font-size: 60px;
+    font-family: Formula1;
+    text-align: center;
+    margin: 245px;
+    /*animation: girar 1s infinite linear;*/
+}
+
+body {
+    background: linear-gradient( 90deg, #037A68, #666769);
+    /*animation: Fiesta 1s infinite linear;*/
+}
+
+.galeria {
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 100px;
+    text-align: center;
+    align-items: flex-start;
+
+}
+
+.galeria_abajo {
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 100px;
+    text-align: center;
+    align-items: flex-end;
+
+}
+
+.item{
+    background-color: grey;
+    color: white;
+    font-size: 24px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/*.card{*/
+/*    animation-name: girar;*/
+/*    animation-duration: 1s;*/
+/*    animation-iteration-count: infinite;*/
+/*}*/
+
+.card:hover{
+    transition: 500ms;
+    /*z-index: 10;*/
+}
+
+.mclaren_text{
+    display: none;
+}
+
+.mclaren:hover{
+    background-color: #ff9800;
+    .mclaren_text{
+        display: block;
+    }
+}
+
+.ferrari_text{
+    display: none;
+}
+
+.ferrari:hover{
+    background-color: #ff0000;
+    .ferrari_text{
+        display: block;
+    }
+}
+
+.redbull_text{
+    display: none;
+}
+
+.redbull:hover{
+    background-color: #001e48;
+    .redbull_text{
+        display: block;
+    }
+}
+
+.mercedes_text{
+    display: none;
+}
+
+.mercedes:hover{
+    background-color: #00a29b;
+    .mercedes_text{
+        display: block;
+    }
+}
+
+.aston-martin_text{
+    display: none;
+}
+
+.aston-martin:hover{
+    background-color: #015950;
+    .aston-martin_text{
+        display: block;
+    }
+}
+
+.alpine_text{
+    display: none;
+}
+
+.alpine:hover{
+    background-color: #0172bb;
+    /*position: relative;*/
+    /*bottom: 150px;*/
+    .alpine_text{
+        display: block;
+    }
+}
+
+.haas_text{
+    display: none;
+}
+
+.haas:hover{
+    background-color: #ff133a;
+    /*position: relative;*/
+    /*bottom: 150px;*/
+    .haas_text{
+        display: block;
+    }
+}
+
+.rb_text{
+    display: none;
+}
+
+.rb:hover{
+    background-color: #213cbb;
+    /*position: relative;*/
+    /*bottom: 150px;*/
+    .rb_text{
+        display: block;
+    }
+}
+
+.williams_text{
+    display: none;
+}
+
+.williams:hover{
+    background-color: #00a1e1;
+    /*position: relative;*/
+    /*bottom: 150px;*/
+    .williams_text{
+        display: block;
+    }
+}
+
+.stake_text{
+    display: none;
+}
+
+.stake:hover{
+    background-color: #000000;
+    /*position: relative;*/
+    /*bottom: 150px;*/
+    .stake_text{
+        display: block;
+    }
+}
